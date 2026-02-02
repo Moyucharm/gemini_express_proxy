@@ -1,6 +1,6 @@
 services:
   gemini-proxy:
-    build: .
+    image: ghcr.io/moyucharm/gemini_express_proxy:latest
     ports:
       - "8787:8787"
     environment:
