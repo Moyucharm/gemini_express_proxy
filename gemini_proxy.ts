@@ -10,7 +10,7 @@ const MODEL_LIST = [
   "gemini-3-pro-image-preview",
   "gemini-2.5-flash-image-preview",
   "gemini-3-flash-preview",
-  "gemini-2.5-falsh"
+  "gemini-2.5-flash"
 ];
 
 const CORS_HEADERS: Record<string, string> = {
